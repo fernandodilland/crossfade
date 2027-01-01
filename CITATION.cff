@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: crossfade
+abstract: "Joins two sounds without a dip or a jump in the volume: measures how alike they are, and from that gets the curve of the crossfade"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/crossfade
+license: MIT
+version: 1.0.0
+date-released: "2027-01-01"
